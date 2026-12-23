@@ -1,4 +1,4 @@
-# Hi, I'm Ashish Ranjan 👋
+# Hi, I'm Ashish Ranjan Kumar 👋
 
 🎓 B.Tech Computer Science & Engineering Student  
 💻 Interested in Python, Data Analysis and Software Development  
